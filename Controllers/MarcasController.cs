@@ -6,9 +6,12 @@ using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.Rendering;
 using Microsoft.EntityFrameworkCore;
 using WebApplication8.Models;
+using Microsoft.AspNetCore.Authorization;
+
 
 namespace WebApplication8.Controllers
 {
+    [Authorize]
     public class MarcasController : Controller
     {
         private readonly MarketsContext _context;
